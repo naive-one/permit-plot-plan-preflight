@@ -24,3 +24,7 @@ node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
 
 - [Permit Plot Plan Preflight Checklist (Telegraph)](https://telegra.ph/US-Residential-Permit-Plot-Plan-Preflight-Checklist-Scale-Setbacks--Lot-Coverage-12-25)
 - [Full Engineering Documentation (Read the Docs)](https://permit-plot-plan-preflight.readthedocs.io/en/latest/)
+- [Static Engineering Reference (GitHub Pages)](https://naive-one.github.io/permit-plot-plan-preflight/)
+- [PlotPlanMaker Docs (GitBook)](https://plotplanmaker.gitbook.io/plotplanmaker-docs/)
+- [ANSI Scale & Setbacks Technical Article (Blogger)](https://plotplanmaker.blogspot.com/2026/12/residential-permit-plot-plan-scale-math.html)
+- [PDF Scale & Scanline Lot Coverage Post (DEV.to)](https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl)
