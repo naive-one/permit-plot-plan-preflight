@@ -1,0 +1,22 @@
+{
+  "name": "permit-plot-plan-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & stdio MCP server to validate residential permit plot plans: imperial/metric PDF scale points, 4-side setbacks, impervious lot coverage, and AutoCAD R12 DXF layers.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://plotplanmaker.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naive-one/permit-plot-plan-preflight.git"
+  },
+  "bin": {
+    "plot-plan-preflight": "./bin/cli.mjs",
+    "plot-plan-preflight-mcp": "./bin/mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/preflight.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

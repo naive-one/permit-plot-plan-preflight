@@ -1,0 +1,7 @@
+site_name: Permit Plot Plan Preflight
+site_description: Deterministic architectural scale, 4-side setback, impervious lot coverage, and AutoCAD R12 DXF validation for US & UK residential permit site plans.
+site_url: https://permit-plot-plan-preflight.readthedocs.io/
+nav:
+  - Overview: index.md
+  - Architectural Scale & Sheet Fit: scale-and-sheets.md
+  - Setbacks, Lot Coverage & DXF: setbacks-and-dxf.md
