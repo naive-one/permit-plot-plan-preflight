@@ -26,6 +26,7 @@ go get github.com/naive-one/permit-plot-plan-preflight@v0.1.1
 - [Fence Measurement Tool (Satellite Takeoff)](https://plotplanmaker.com/fence-measurement-tool)
 - [Find Lot Size by Address](https://plotplanmaker.com/find-lot-size)
 - [Property Area Calculator](https://plotplanmaker.com/property-area-calculator)
+- [Lot Coverage & Impervious Surface Calculator](https://plotplanmaker.com/lot-coverage-calculator)
 - [Fence Permit Plot Plan](https://plotplanmaker.com/fence-permit-plot-plan)
 - [Deck Framing Plan](https://plotplanmaker.com/deck-framing-plan)
 - [ADU & Pool Site Plan](https://plotplanmaker.com/adu-and-pool-site-plan)
