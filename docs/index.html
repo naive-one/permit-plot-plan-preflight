@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Permit Plot Plan Preflight — ANSI Scale, Setbacks &amp; AutoCAD R12 DXF Spec</title>
-  <meta name="description" content="Zero-dependency MIT CLI &amp; MCP server for validating US and UK residential permit plot plans, ANSI Letter/Tabloid scale math, setbacks, and AutoCAD R12 DXF files.">
+  <meta name="description" content="Zero-dependency MIT CLI, Go library &amp; MCP server for validating US and UK residential permit plot plans, ANSI Letter/Tabloid scale math, setbacks, lot coverage, and AutoCAD R12 DXF files.">
   <style>body{font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111827}a{color:#0f2942}code{background:#f3f4f6;padding:2px 6px;border-radius:4px}</style>
 </head>
 <body>
-  <h1>Permit Plot Plan Preflight (MIT CLI &amp; MCP Server)</h1>
+  <h1>Permit Plot Plan Preflight (MIT CLI, Go Module &amp; MCP Server)</h1>
   <p>Deterministic engineering validator for residential building permit plot plans (site plans), built alongside <a href="https://plotplanmaker.com/">PlotPlanMaker</a> — an online <a href="https://plotplanmaker.com/site-plan-generator">Site Plan Generator</a> exporting 300 DPI ANSI Letter/Tabloid vector PDFs, PNGs, and 5-layer AutoCAD R12 <code>.dxf</code> files in feet.</p>
   <h2>What It Verifies</h2>
   <ul>
@@ -16,17 +16,24 @@
     <li><strong>Four-Side Setbacks &amp; Impervious Coverage</strong>: Checks front, rear, left, and right lot clearances and deduplicates overlapping polygons.</li>
     <li><strong>AutoCAD R12 DXF Validation</strong>: Verifies <code>$INSUNITS = 2</code> (feet) and standard permit CAD layers.</li>
   </ul>
-  <h2>Interactive Residential Permit Workflows</h2>
+  <h2>Interactive Residential Permit &amp; Measurement Workflows</h2>
   <ul>
     <li><a href="https://plotplanmaker.com/">Plot Plan Maker (US Residential Permits)</a></li>
     <li><a href="https://plotplanmaker.com/site-plan-from-google-maps">Site Plan from Google Maps &amp; County GIS Calibration</a></li>
+    <li><a href="https://plotplanmaker.com/deed-plotter">Free Online Deed Plotter (Metes &amp; Bounds to DXF)</a></li>
+    <li><a href="https://plotplanmaker.com/fence-measurement-tool">Satellite Fence Measurement Tool &amp; Material Takeoff</a></li>
+    <li><a href="https://plotplanmaker.com/find-lot-size">Find Lot Size by Address on Aerial Imagery</a></li>
+    <li><a href="https://plotplanmaker.com/property-area-calculator">Property Area Calculator &amp; Yard Measurer</a></li>
     <li><a href="https://plotplanmaker.com/fence-permit-plot-plan">Fence Permit Plot Plan Template</a></li>
     <li><a href="https://plotplanmaker.com/deck-framing-plan">Deck Framing Plan &amp; Site Plan</a></li>
+    <li><a href="https://plotplanmaker.com/adu-and-pool-site-plan">ADU &amp; Pool Site Plan Template</a></li>
     <li><a href="https://plotplanmaker.com/uk-site-location-plan">UK 1:1250 Site Location Plan (ISO A4/A3)</a></li>
   </ul>
-  <h2>Source &amp; Companion Docs</h2>
+  <h2>Source, Package Registries &amp; Companion Docs</h2>
   <ul>
     <li><a href="https://github.com/naive-one/permit-plot-plan-preflight">GitHub Repository (MIT)</a></li>
+    <li><a href="https://pkg.go.dev/github.com/naive-one/permit-plot-plan-preflight@v0.1.1">Go Package Documentation (pkg.go.dev)</a></li>
+    <li><a href="https://socket.dev/go/package/github.com/naive-one/permit-plot-plan-preflight">Socket.dev Go Package Overview</a></li>
     <li><a href="https://permit-plot-plan-preflight.readthedocs.io/en/latest/">Read the Docs</a></li>
     <li><a href="https://plotplanmaker.gitbook.io/plotplanmaker-docs/">GitBook Engineering Reference</a></li>
     <li><a href="https://plotplanmaker.blogspot.com/2026/12/residential-permit-plot-plan-scale-math.html">Blogger Technical Notes</a></li>
