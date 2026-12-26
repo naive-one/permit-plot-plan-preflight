@@ -35,6 +35,7 @@ go get github.com/naive-one/permit-plot-plan-preflight@v0.1.1
 
 - [Go Package Reference (pkg.go.dev)](https://pkg.go.dev/github.com/naive-one/permit-plot-plan-preflight@v0.1.1)
 - [Go Package Security Overview (Socket.dev)](https://socket.dev/go/package/github.com/naive-one/permit-plot-plan-preflight)
+- [Lot Coverage & Metes-and-Bounds Engineering Note (Mataroa)](https://plotplanmaker.mataroa.blog/blog/polygon-union-lot-coverage-metes-and-bounds-closure-math-and-ansi-120-permit-plot-plans/)
 - [Permit Plot Plan Preflight Checklist (Telegraph)](https://telegra.ph/US-Residential-Permit-Plot-Plan-Preflight-Checklist-Scale-Setbacks--Lot-Coverage-12-25)
 - [Full Engineering Documentation (Read the Docs)](https://permit-plot-plan-preflight.readthedocs.io/en/latest/)
 - [Static Engineering Reference (GitHub Pages)](https://naive-one.github.io/permit-plot-plan-preflight/)
