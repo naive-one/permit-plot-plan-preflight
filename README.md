@@ -28,3 +28,6 @@ node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
 - [PlotPlanMaker Docs (GitBook)](https://plotplanmaker.gitbook.io/plotplanmaker-docs/)
 - [ANSI Scale & Setbacks Technical Article (Blogger)](https://plotplanmaker.blogspot.com/2026/12/residential-permit-plot-plan-scale-math.html)
 - [PDF Scale & Scanline Lot Coverage Post (DEV.to)](https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl)
+
+- **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/permit-plot-plan-preflight
+- **MCPServers.org Listing**: https://mcpservers.org/servers/naive-one/permit-plot-plan-preflight
