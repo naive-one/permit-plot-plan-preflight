@@ -1,6 +1,6 @@
 # permit-plot-plan-preflight
 
-Zero-dependency MIT CLI and stdio MCP server for preflighting US & UK residential permit plot plans (site plans): exact PDF architectural scale math (`1"=20'`, `1"=10'`), ANSI Letter/Tabloid sheet fit, four-side setback compliance, and AutoCAD R12 `.dxf` (`$INSUNITS=2`) layer validation.
+Zero-dependency MIT CLI, Go library, and stdio MCP server for preflighting US & UK residential permit plot plans (site plans): exact PDF architectural scale math (`1"=20'`, `1"=10'`), ANSI Letter/Tabloid sheet fit, four-side setback compliance, residential lot coverage %, and AutoCAD R12 `.dxf` (`$INSUNITS=2`) layer validation.
 
 Companion open-source utility for **[PlotPlanMaker](https://plotplanmaker.com/)** — browser-based permit plot plan drafting with 300 DPI vector Clean Permit CAD PDF, Aerial Overlay, PNG, and AutoCAD R12 DXF export.
 
@@ -9,6 +9,12 @@ Companion open-source utility for **[PlotPlanMaker](https://plotplanmaker.com/)*
 ```bash
 npm test
 node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
+```
+
+Go library:
+
+```bash
+go get github.com/naive-one/permit-plot-plan-preflight@v0.1.1
 ```
 
 ## Interactive Permit & Measurement Workflows
@@ -25,8 +31,10 @@ node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
 - [ADU & Pool Site Plan](https://plotplanmaker.com/adu-and-pool-site-plan)
 - [UK Site Location Plan (1:1250)](https://plotplanmaker.com/uk-site-location-plan)
 
-## Companion Documentation & Reference Guides
+## Companion Documentation & Package Registries
 
+- [Go Package Reference (pkg.go.dev)](https://pkg.go.dev/github.com/naive-one/permit-plot-plan-preflight@v0.1.1)
+- [Go Package Security Overview (Socket.dev)](https://socket.dev/go/package/github.com/naive-one/permit-plot-plan-preflight)
 - [Permit Plot Plan Preflight Checklist (Telegraph)](https://telegra.ph/US-Residential-Permit-Plot-Plan-Preflight-Checklist-Scale-Setbacks--Lot-Coverage-12-25)
 - [Full Engineering Documentation (Read the Docs)](https://permit-plot-plan-preflight.readthedocs.io/en/latest/)
 - [Static Engineering Reference (GitHub Pages)](https://naive-one.github.io/permit-plot-plan-preflight/)
