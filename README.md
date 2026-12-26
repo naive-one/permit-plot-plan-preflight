@@ -11,13 +11,18 @@ npm test
 node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
 ```
 
-## Interactive Permit Workflows
+## Interactive Permit & Measurement Workflows
 
 - [Plot Plan Maker (Home)](https://plotplanmaker.com/)
 - [Site Plan Generator](https://plotplanmaker.com/site-plan-generator)
 - [Site Plan from Google Maps](https://plotplanmaker.com/site-plan-from-google-maps)
+- [Free Online Deed Plotter (Metes & Bounds)](https://plotplanmaker.com/deed-plotter)
+- [Fence Measurement Tool (Satellite Takeoff)](https://plotplanmaker.com/fence-measurement-tool)
+- [Find Lot Size by Address](https://plotplanmaker.com/find-lot-size)
+- [Property Area Calculator](https://plotplanmaker.com/property-area-calculator)
 - [Fence Permit Plot Plan](https://plotplanmaker.com/fence-permit-plot-plan)
 - [Deck Framing Plan](https://plotplanmaker.com/deck-framing-plan)
+- [ADU & Pool Site Plan](https://plotplanmaker.com/adu-and-pool-site-plan)
 - [UK Site Location Plan (1:1250)](https://plotplanmaker.com/uk-site-location-plan)
 
 ## Companion Documentation & Reference Guides
@@ -29,5 +34,6 @@ node bin/cli.mjs --lot-w 80 --lot-d 120 --scale 20 --sheet letter
 - [ANSI Scale & Setbacks Technical Article (Blogger)](https://plotplanmaker.blogspot.com/2026/12/residential-permit-plot-plan-scale-math.html)
 - [PDF Scale & Scanline Lot Coverage Post (DEV.to)](https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl)
 
-- **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/permit-plot-plan-preflight
-- **MCPServers.org Listing**: https://mcpservers.org/servers/naive-one/permit-plot-plan-preflight
+## MCP Directory Listings
+
+Browse tools, check quality scores, or inspect this server online via the [Glama MCP server listing](https://glama.ai/mcp/servers/naive-one/permit-plot-plan-preflight) and [MCPServers.org listing](https://mcpservers.org/servers/naive-one/permit-plot-plan-preflight).
