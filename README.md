@@ -1,5 +1,7 @@
 # permit-plot-plan-preflight
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-naive-one-permit-plot-plan-preflight-7b3fedb7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-naive-one-permit-plot-plan-preflight-7b3fedb7)
+
 Zero-dependency MIT CLI, Go library, and stdio MCP server for preflighting US & UK residential permit plot plans (site plans): exact PDF architectural scale math (`1"=20'`, `1"=10'`), ANSI Letter/Tabloid sheet fit, four-side setback compliance, residential lot coverage %, and AutoCAD R12 `.dxf` (`$INSUNITS=2`) layer validation.
 
 Companion open-source utility for **[PlotPlanMaker](https://plotplanmaker.com/)** — browser-based permit plot plan drafting with 300 DPI vector Clean Permit CAD PDF, Aerial Overlay, PNG, and AutoCAD R12 DXF export.
